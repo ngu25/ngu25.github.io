@@ -1,0 +1,43 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="{{ '/' | relative_url }}">
+      <img class="site-brand-favicon" src="{{ '/assets/images/favicon/favicon-32x32.png' | relative_url }}" alt="" width="17" height="17" />
+      <span class="led-dot" aria-hidden="true"></span>
+      <span>beeping buzzers, blinking lights</span>
+    </a>
+
+    <div class="header-right">
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link{% if page.url == '/' or page.url == '/index.html' %} is-active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+        <a class="nav-link{% if page.url contains '/projects' %} is-active{% endif %}" href="{{ '/projects/' | relative_url }}">Projects</a>
+        <a class="nav-link{% if page.url contains '/blog' or page.layout == 'post' %} is-active{% endif %}" href="{{ '/blog/' | relative_url }}">Blog</a>
+        <a class="nav-link{% if page.url contains '/rnr' %} is-active{% endif %}" href="{{ '/rnr/' | relative_url }}">Off the Bench</a>
+        <a class="nav-link{% if page.url contains '/resume' %} is-active{% endif %}" href="{{ '/resume/' | relative_url }}">Resume</a>
+      </nav>
+
+      <button id="site-theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="Toggle dark and light mode" title="Toggle Dark / Light Mode">
+        <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+        </svg>
+        <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+        </svg>
+      </button>
+
+      <button id="mobile-menu-toggle" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation">
+    <a class="nav-link{% if page.url == '/' or page.url == '/index.html' %} is-active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+    <a class="nav-link{% if page.url contains '/projects' %} is-active{% endif %}" href="{{ '/projects/' | relative_url }}">Projects</a>
+    <a class="nav-link{% if page.url contains '/blog' or page.layout == 'post' %} is-active{% endif %}" href="{{ '/blog/' | relative_url }}">Blog</a>
+    <a class="nav-link{% if page.url contains '/rnr' %} is-active{% endif %}" href="{{ '/rnr/' | relative_url }}">Off the Bench</a>
+    <a class="nav-link{% if page.url contains '/resume' %} is-active{% endif %}" href="{{ '/resume/' | relative_url }}">Resume</a>
+  </nav>
+</header>

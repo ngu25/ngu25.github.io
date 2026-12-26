@@ -1,29 +1,67 @@
 ---
-# blog page must be named index.html and in its own folder to support pagination
-# https://jekyllrb.com/docs/pagination/
 layout: page
 title: Blog
 ---
-<section class="list">
-	{% if site.posts.size == 0 %}
-		<p class="text-center">Nothing published yet!</p>
-	{% elsif site.paginate %}
-		{% for post in paginator.posts %}
-			{% if post.category == 'blog' %}
-				{% if post.hidden != true %}
-					{% include blog-post.html %}
-				{% endif %}
-			{% endif %}
-		{% endfor %}
 
-		{% include pagination.html%}
-	{% else %}
-		{% for post in site.posts %}
-			{% if post.category == 'blog' %}
-				{% if post.hidden != true %}
-					{% include blog-post.html %}
-				{% endif %}
-			{% endif %}
-		{% endfor %}
-	{% endif %}
-</section>
+<div class="page-header">
+  <div>
+    <h1 class="page-title">Blog</h1>
+    <p class="page-subtitle">
+      Chronological archive of notes on hardware design, technology, reading highlights, and long-distance rides.
+    </p>
+    <div class="filter-bar" data-filter-group="blog">
+      <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+      <button type="button" class="filter-btn" data-filter="hardware">Hardware</button>
+      <button type="button" class="filter-btn" data-filter="notes">Notes &amp; Tech</button>
+      <button type="button" class="filter-btn" data-filter="rides">Rides</button>
+      <button type="button" class="filter-btn" data-filter="reading">Reading</button>
+    </div>
+  </div>
+  <a class="section-link" href="{{ '/tags/' | relative_url }}">Browse by Tags →</a>
+</div>
+
+{% assign blog_posts = site.posts | where: "category", "blog" | where_exp: "p", "p.hidden != true" | sort: "date" | reverse %}
+
+{% if blog_posts.size == 0 %}
+  <p class="muted">Nothing published yet!</p>
+{% else %}
+  <div class="row-list">
+    {% for post in blog_posts %}
+      {% assign tlist = post.tags | join: "," | downcase %}
+      {% assign bucket = "notes" %}
+      {% if tlist contains "hardware" or tlist contains "analog" or tlist contains "ai" or tlist contains "electronics" or tlist contains "clevertronics" %}
+        {% assign bucket = "hardware" %}
+      {% elsif tlist contains "rides" or tlist contains "cycling" or tlist contains "trip_with_me" %}
+        {% assign bucket = "rides" %}
+      {% elsif tlist contains "reading" or tlist contains "kindle" or tlist contains "books" %}
+        {% assign bucket = "reading" %}
+      {% endif %}
+
+      <a class="card card-interactive row-card" href="{{ post.url | relative_url }}" data-filter-item="blog" data-cats="{{ bucket }}">
+        {% if post.image and post.image != "" %}
+          <div class="row-thumb">
+            <img src="{{ post.image | relative_url }}" alt="{{ post.title }}" loading="lazy" />
+          </div>
+        {% endif %}
+        <div class="row-content">
+          <div class="row-top">
+            <h2 class="row-title">{{ post.title }}</h2>
+            <span class="row-meta">
+              <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+            </span>
+          </div>
+          {% if post.description and post.description != "" %}
+            <p class="row-summary">{{ post.description }}</p>
+          {% endif %}
+          {% if post.tags and post.tags.size > 0 %}
+            <div class="row-tags">
+              {% for tag in post.tags %}
+                {% if tag != "blog" %}<span class="tag">#{{ tag }}</span>{% endif %}
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      </a>
+    {% endfor %}
+  </div>
+{% endif %}

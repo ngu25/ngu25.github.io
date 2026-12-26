@@ -1,0 +1,55 @@
+# Landing Page Content — edit text here without ever touching HTML!
+
+hero_description: >-
+  I architect and ship <strong>mixed-signal, high-speed FPGA/SoC hardware</strong>
+  for industrial, RF, and aerospace systems - focusing on
+  <strong>design reliability and cross-functionals</strong> from architecture
+  through production transition.
+
+contact_intro: >-
+  Let’s connect - whether it’s about electronics design, a project inquiry,
+  or a consulting engagement, I’d be happy to discuss and explore how we can
+  work together.
+
+core_focus:
+  - title: "Mixed-Signal & High-Speed"
+    accent: "accent"
+    description: "Kintex FPGA, Zynq MPSoC, Multi-layer PCBs (8–14L), PCIe, 10G SFP, DDR, and low-noise analog stages."
+  - title: "SI/PI & EMI/EMC"
+    accent: "led"
+    description: "SIwave, PDN optimization, precision clocking, grounding, and compliance design."
+  - title: "Reliability & Bring-Up"
+    accent: "warm"
+    description: "Test and validation plans, lab bring-up scripts, and clean transition into production."
+
+featured_spaces:
+  - name: "Element14"
+    subtitle: "RoadTests & Design Challenges"
+    badge: "e14"
+    badge_color: "var(--led)"
+    url: "https://community.element14.com/members/navadeepganesh"
+  - name: "RedPitaya"
+    subtitle: "Featured Student Projects"
+    badge: "RP"
+    badge_color: "#ef4444"
+    url: "https://redpitaya.com/student-projects"
+  - name: "YouTube Playlist"
+    subtitle: "Hardware demos & tech picks"
+    badge: "youtube"
+    badge_color: "#ef4444"
+    url: "https://www.youtube.com/playlist?list=PL54IX_-0LCb2lb6VJ3I6CW-PSyIcgapK-"
+
+# Shown only if the live GitHub API is offline or rate-limited
+github_fallback_repos:
+  - name: "LightUpLife-Element-14"
+    description: "WiFi-connected addressable RGB desktop LED towers synchronized with display vibrancy."
+    url: "https://github.com/ngu25/LightUpLife-Element-14"
+  - name: "Study_Buddy"
+    description: "Modular stackable desktop pomodoro timer with presence detection and ambient LEDs."
+    url: "https://github.com/ngu25/Study_Buddy"
+  - name: "redpitaya_student_tryout"
+    description: "RedPitaya STEMLab 125-10 student instrumentation experiments and measurements."
+    url: "https://github.com/ngu25/redpitaya_student_tryout"
+  - name: "AgriBot_RUASIC2020"
+    description: "Multiutility agricultural robotics platform with CAD models and sensor telemetry."
+    url: "https://github.com/ngu25/AgriBot_RUASIC2020"

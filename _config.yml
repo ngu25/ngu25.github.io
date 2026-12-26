@@ -1,49 +1,35 @@
-# main text of home
-# bundle exec jekyll serve to build locally
+# Site configuration — Navadeep Ganesh
+# Local build: bundle exec jekyll serve
+
 name: Navadeep Ganesh
-bio: "Beeping buzzer and blinking lights"
+title: Navadeep Ganesh
+bio: "beeping buzzers, blinking lights"
+description: "Electronics engineer architecting mixed-signal, high-speed FPGA/SoC hardware for industrial, RF, and aerospace systems."
 
-# twitter summary info
-description: A blog about technology and stuff related
-
-# if it's an external image, update below for true
-# better with square images
-external-image: false
 picture: assets/images/profile.jpg
 
-# If you want to include your resume, set to true
-# and specify source (external or local).
-resume: false
-resume-external: false
-resume-url: resume
-
-# If you want to include your rnr, set to true
-# and specify source (external or local).
-rnr: true
-rnr-external: false
-rnr-url: rnr
-
-# Site URL - Your Web3 domain
+# Site URL
 url: https://ngu25.github.io
-#url: https://navadeep.brave
 baseurl: ""
-
 permalink: /:title/
 
-# default theme "dark" | "light"
+# Default theme: "dark" | "light"
 data-theme: dark
 
-# To enable google analytics, supply your token below
+# Analytics
 analytics-google: G-XHQQZ40Q1S
 
-# To enable piwik tracking, supply your url & site ID below
-# analytics-piwik-url: 'piwik.my-host.com'
-# analytics-piwik-id: 1
+# Contact Form (Formspree)
+formspree_endpoint: "https://formspree.io/f/mdabbqna"
 
-# if you don't want comments in your posts, leave categories empty
+# Goodreads (Off the Bench)
+goodreads_user_id: "159512865"
+goodreads_handle: "ngu25"
+
+# Disqus comments on blog posts
 disqus:
   shortname: https-navadeepganeshu-github-io
-  categories: [blog, project] # only show disqus for posts that have these categories
+  categories: [blog]
 
 # Social links
 linkedin: ngu25
@@ -54,33 +40,13 @@ email: navadeep@duck.com
 
 authors:
   navadeepganeshu:
-    name: Navadeep
-    bio: "Beeping buzzer and blinking lights"
-    external-image: false
+    name: Navadeep Ganesh
+    bio: "beeping buzzers, blinking lights"
     picture: assets/images/profile.jpg
 
-# Site layout options
-width: large
-
-# Pagination settings
-pagination:
-  enabled: true
-  sort_reverse: true
-  title: ":title"
-  per_page: 10
-  permalink: "/:num/"
-
 # Feature toggles
-projects: true
-about: true
-blog: true
 read-time: true
 show-tags: true
-related: true
-show-author: true
-animation: true
-
-# Post navigation
 post-advance-links: [blog]
 
 # Default post settings
@@ -91,7 +57,7 @@ defaults:
     values:
       hidden: false
 
-# Web3 Configuration
+# Web3 Configuration (preserved)
 web3_domain: "navadeep.brave"
 crypto_addresses:
   bitcoin: "navadeep.brave"
@@ -105,19 +71,6 @@ plugins:
   - jekyll-gist
   - jekyll-feed
   - jemoji
-  - jekyll-admin
-  - jekyll-paginate-v2
-
-# Plugin settings
-jekyll-mentions:
-  base_url: https://github.com
-
-# HTML compression
-compress_html:
-  ignore:
-    envs:
-      - development
-      - stage
 
 # Build exclusions
 exclude:

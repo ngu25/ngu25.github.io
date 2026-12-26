@@ -1,0 +1,181 @@
+# Projects data — automatically sorted chronologically (newest first) by `date` (YYYY-MM-DD).
+# - Top 4 `maker` entries by `date` automatically appear on the landing page under Maker & Community.
+# - All `maker` entries appear chronologically on /projects/ with cover images.
+# - `systems` entries appear ONLY on the landing page under Projects -> Systems.
+# Supported links per project: `url-e14` and/or `url-github` (both display when provided).
+
+maker:
+  - title: "Light Up Life"
+    category: "Maker & Community"
+    date: "2025-11-15"
+    year: "2025"
+    cover: "/assets/images/projects/rgb_p14.jpg"
+    summary: "Desktop tower LED built to syncronize with the display vibrancy, real-time, WiFi connected with Addressable RGB LEDs."
+    tags: ["LED", "WiFi", "Project14"]
+    url-e14: "https://community.element14.com/challenges-projects/design-challenges/light-up-your-life/f/forum/56431/desk-led-towers---the-demo---rgb-for-radiantgoofybulbs"
+    url-github: "https://github.com/ngu25/LightUpLife-Element-14"
+
+  - title: "Study Buddy"
+    category: "Maker & Community"
+    date: "2025-09-15"
+    year: "2025"
+    cover: "/assets/images/projects/study_buddy.jpg"
+    summary: "A modular desktop device, with pomodoro timer, presense detection and ambient LEDs, all stackable and configurable to tinker on."
+    tags: ["Toy", "Lion Circuits", "Hackathon"]
+    url-github: "https://github.com/ngu25/Study_Buddy"
+
+  - title: "STM32U5A9J-DK Discovery Kit — RoadTest"
+    category: "RoadTests"
+    date: "2023-11-15"
+    year: "2023"
+    cover: "/assets/images/projects/stm32u5_rt.jpg"
+    summary: "Full hardware and TouchGFX embedded display evaluation of the ultra-low-power STM32U5A9J-DK platform."
+    tags: ["STM32", "Embedded Display", "RoadTest"]
+    url-e14: "https://community.element14.com/products/roadtest/rv/roadtest_reviews/1749/review_of_stm32u5a9j-dk_discovery_kit_with_embedded_display"
+
+  - title: "Path to Programmable III — MiniZed Flight Display"
+    category: "Maker & Community"
+    date: "2023-08-15"
+    year: "2023"
+    cover: "/assets/images/projects/minized_flight.jpg"
+    summary: "Zynq MiniZed multisensory interface driving a real-time flight simulator display using 10-DoF PMOD NAV sensors and Processing 4.0."
+    tags: ["Zynq MiniZed", "FPGA", "Sensor Fusion"]
+    url-e14: "https://community.element14.com/challenges-projects/design-challenges/pathprogrammable3/b/blog/posts/path-to-programmable-iii-with-minized-project-blog-flight-simulator-ui-using-multisensory-interface-with-processing-4-0-2098502797"
+
+  - title: "RedPitaya STEMLab Student Projects"
+    category: "Maker & Community"
+    date: "2021-12-13"
+    year: "2021"
+    cover: "/assets/images/projects/xtal_testing_rp.jpeg"
+    summary: "Instrumentation experiments and crystal characterization setups built on the RedPitaya STEMLab 125-10 — featured on RedPitaya's teaching materials page."
+    tags: ["RedPitaya", "Instrumentation", "Test"]
+    url-github: "https://github.com/ngu25/redpitaya_student_tryout/"
+
+  - title: "Go Discrete: Go Power (Magnetics Challenge)"
+    category: "Maker & Community"
+    date: "2021-11-10"
+    year: "2021"
+    cover: "/assets/images/projects/magnetics_proj.jpeg"
+    summary: "Custom discrete power converter build experimenting with Wurth Elektronik magnetic components, efficiency curves, and bench thermal checks."
+    tags: ["Power Electronics", "Magnetics"]
+    url-e14: "https://community.element14.com/challenges-projects/design-challenges/experimenting-with-magnetic-components/b/blog/posts/go-discrete-go-power-2-building-and-testing-the-power-converter"
+
+  - title: "MAX77714 Multichannel PMIC — RoadTest Review"
+    category: "RoadTests"
+    date: "2021-09-25"
+    year: "2021"
+    cover: "/assets/images/projects/max77714_rt.jpeg"
+    summary: "Bench characterization and power-rail sequencing evaluation of the MAX77714 PMIC EVM — recognized as Best Student RoadTester of 2021."
+    tags: ["PMIC", "Power", "RoadTest"]
+    url-e14: "https://community.element14.com/products/roadtest/rv/roadtest_reviews/1482/summer_of_fpgas_max7"
+
+  - title: "DIY 100 kHz VCO — Build & Test"
+    category: "Maker & Community"
+    date: "2021-08-10"
+    year: "2021"
+    cover: "/assets/images/projects/cover_vco.jpg"
+    summary: "Discrete voltage-controlled oscillator designed, prototyped, and bench-characterized up to 100 kHz for the DIY Test Instrumentation challenge."
+    tags: ["Analog", "Test Gear"]
+    url-e14: "https://community.element14.com/challenges-projects/project14/diy-test-instrumentation/b/blog/posts/diy-100khz-vco---build-test"
+
+  - title: "Trinamic TMCM-0960-MotionPy SBC + Stepper Motor — Review"
+    category: "RoadTests"
+    date: "2021-05-23"
+    year: "2021"
+    cover: "/assets/images/projects/trimanic_rt.jpg"
+    summary: "Evaluation of Trinamic TMCM-0960-MotionPy SBC and stepper driver hardware using Python motor-control workflows."
+    tags: ["Motor Control", "RoadTest"]
+    url-e14: "https://community.element14.com/products/roadtest/rv/roadtest_reviews/970/trinamic_tmcm-0960-m"
+
+  - title: "DigiStep — PSoC4 Digital Stepper Controller"
+    category: "Maker & Community"
+    date: "2021-04-10"
+    year: "2021"
+    cover: "/assets/images/projects/psoc_dfever.jpg"
+    summary: "First-place Element14 Project14 build implementing stepper control logic purely in PSoC4 Configurable Logic Blocks (CLB) with zero CPU overhead."
+    tags: ["PSoC4", "Digital Logic", "1st Place"]
+    url-e14: "https://community.element14.com/challenges-projects/project14/digitalfever/b/blog/posts/digistep-a-digital-stepper-motor-controller-using-psoc4"
+
+  - title: "Trinamic TMC2300-IoT-REF Stepper Driver — RoadTest"
+    category: "RoadTests"
+    date: "2021-02-27"
+    year: "2021"
+    cover: "/assets/images/projects/tmc2300_rt.jpg"
+    summary: "Bench evaluation of low-voltage silent stepper driving with StealthChop2 on the TMC2300-IoT reference kit."
+    tags: ["Motor Driver", "RoadTest"]
+    url-e14: "https://community.element14.com/products/roadtest/rv/roadtest_reviews/949/trinamic_tmc2300-iot"
+
+  - title: "AquaLoop — All-Analog 4–20 mA Level Indicator"
+    category: "Maker & Community"
+    date: "2021-02-19"
+    year: "2021"
+    cover: "/assets/images/projects/aqualoop_proj.jpg"
+    summary: "Zero-microcontroller industrial current loop built with discrete op-amps, comparators, and an R-2R ladder for noise-immune transmission."
+    tags: ["Analog", "4-20mA"]
+    url-e14: "https://community.element14.com/challenges-projects/project14/dataconversion/b/blog/posts/aqualoop-4-20ma-current-loop-based-water-level-indicator"
+
+  - title: "Infineon BLDC Shield + XMC 4700 — RoadTest"
+    category: "RoadTests"
+    date: "2020-11-14"
+    year: "2020"
+    cover: "/assets/images/projects/test1_expind.jpeg"
+    summary: "Hardware evaluation of the Infineon IFX007T BLDC motor drive shield paired with the XMC 4700 Relax Kit."
+    tags: ["BLDC", "Power", "RoadTest"]
+    url-e14: "https://community.element14.com/products/roadtest/rv/roadtest_reviews/909/infineon_bldc_shield"
+
+  - title: "Arty-S7 MicroBlaze Sensor Fusion"
+    category: "Maker & Community"
+    date: "2020-11-09"
+    year: "2020"
+    cover: "/assets/images/projects/redpitaya_proj.png"
+    summary: "MicroBlaze soft-core platform on an Arty-S7 FPGA board interfacing a 10-DoF PMOD NAV inertial sensor."
+    tags: ["Arty-S7 FPGA", "MicroBlaze"]
+    url-e14: "https://community.element14.com/technologies/fpga-group/b/blog/posts/arty-s7-workshop-experience-blazing-with-microblaze"
+
+  - title: "Taiyo Yuden BLE EVK — Miniature BLE Automation"
+    category: "RoadTests"
+    date: "2020-08-22"
+    year: "2020"
+    cover: "/assets/images/projects/drafting_vco.jpeg"
+    summary: "Multichannel Bluetooth Low Energy appliance control build and bench evaluation of the Taiyo Yuden nRF52811 BLE module."
+    tags: ["BLE", "Embedded", "RoadTest"]
+    url-e14: "https://community.element14.com/technologies/embedded/b/blog/posts/taiyo-yuden-ble-evk-miniature-ble-automation"
+
+  - title: "Multiutility AgriBot"
+    category: "Maker & Community"
+    date: "2020-02-15"
+    year: "2020"
+    cover: "/assets/images/projects/aqualoop_p14.jpg"
+    summary: "Field robotics platform combining multi-sensor telemetry, CAD assembly, and MATLAB visualization for agricultural monitoring."
+    tags: ["Embedded", "CAD", "MATLAB"]
+    url-github: "https://github.com/ngu25/AgriBot_RUASIC2020"
+
+systems:
+  - title: "FPGA & MCU Data Acquisition Systems"
+    category: "Systems"
+    date: "2026-01-01"
+    year: "2025–2026"
+    summary: "3+ industrial and aerospace DAQ/control platforms built on multi-layer PCBs with Kintex FPGA, STM32, mixed-signal conditioning, and EMI/EMC-hardened power stages."
+    tags: ["Kintex FPGA", "Mixed-Signal", "SI/PI"]
+
+  - title: "E-Band Radio Zynq MPSoC Hardware"
+    category: "Systems"
+    date: "2024-06-01"
+    year: "2023–2025"
+    summary: "High-speed telecom hardware featuring Zynq MPSoC, 10G Optical SFP, multi-gigabit Ethernet, precision clocking, and Ansys SIwave SI/PI validation."
+    tags: ["Zynq MPSoC", "10G SFP", "SI/PI"]
+
+  - title: "Active Cell-Balancing BMS (Fuzzy Logic)"
+    category: "Systems"
+    date: "2023-04-01"
+    year: "2023"
+    summary: "Design and simulation of an inductor-based active cell-balancing topology for battery management systems governed by fuzzy logic control."
+    tags: ["Power Electronics", "BMS", "Simulation"]
+    url-github: "https://github.com/ngu25/Fuzzy_CellBalancing"
+
+  - title: "Li-Ion BMS SoC Estimation (EKF)"
+    category: "Systems"
+    date: "2022-12-01"
+    year: "2022"
+    summary: "Cell-level Extended Kalman Filter SoC estimation algorithm developed in MATLAB/Simulink and validated against experimental drive-cycle battery datasets."
+    tags: ["MATLAB/Simulink", "EKF", "BMS", "Battery Systems"]

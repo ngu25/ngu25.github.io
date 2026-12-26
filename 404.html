@@ -1,14 +1,12 @@
 ---
-layout: default
-permalink: /404.html 
+layout: page
+title: "Page Not Found"
+permalink: /404.html
 ---
 
-<section class="lost-container">
-  <h1>Uh oh!</h1>
-  <div class="link">
-    <img class="selfie" alt="{{ site.name }}" src="{{ site.url }}/assets/images/error.gif" />
-  </div>
-  <br />
-  <br />
-  <a href="/">Take me home!</a>
-</section>
+<div class="lost-box">
+  <h1 class="page-title">404 — Signal Lost</h1>
+  <img src="{{ '/assets/images/error.gif' | relative_url }}" alt="Page not found" />
+  <p class="muted" style="font-size:0.875rem;margin-bottom:1.25rem;">The page you tuned into doesn't exist.</p>
+  <a class="btn btn-primary" href="{{ '/' | relative_url }}">Take me home</a>
+</div>

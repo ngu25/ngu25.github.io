@@ -4,8 +4,13 @@ title: Contact
 permalink: /contact/
 ---
 
-__Say Hello!__
-
-Let's connect - whether it's about electronics design, a project inquiry, or a consulting engagement, I'd be happy to discuss and explore how we can work together.
+<div class="page-header">
+  <div>
+    <h1 class="page-title">Contact</h1>
+    <p class="page-subtitle">
+      {{ site.data.home.contact_intro }}
+    </p>
+  </div>
+</div>
 
 {% include contact-form.html %}

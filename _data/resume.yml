@@ -1,0 +1,98 @@
+# Structured Resume & Experience data (year-only dates; parametric nuggets for web, full details reserved for PDF)
+experience:
+  - role: "Lead Design Engineer"
+    company: "Veeyes Electronics"
+    period: "2025 – Present"
+    current: true
+    nuggets:
+      - "Mixed-Signal & Power"
+      - "Kintex FPGA / STM32"
+      - "NPD"
+    params:
+      - label: "Platforms"
+        value: "3+ DAQ & Control Systems"
+      - label: "Hardware Stack"
+        value: "Kintex FPGA · STM32 · 8–14L PCB"
+      - label: "Domains"
+        value: "Analog · Power · Mixed-Signal"
+      - label: "Focus"
+        value: "EMI/EMC · Reliability · NPD"
+
+  - role: "Electronic Design Engineer"
+    company: "Astrome Technologies"
+    period: "2023 – 2025"
+    current: false
+    nuggets:
+      - "Zynq MPSoC"
+      - "E-Band Radio"
+      - "10G SFP & Multi-GbE"
+      - "Clocking & RF Bring-Up"
+    params:
+      - label: "System"
+        value: "E-Band Radio · Zynq MPSoC"
+      - label: "High-Speed"
+        value: "10G Optical SFP · Multi-GbE"
+      - label: "Analysis"
+        value: "SI/PI (DCIR, Z-Parameters)"
+      - label: "Validation"
+        value: "Clocking · RF Test Automation"
+
+  - role: "Project Intern"
+    company: "Bosch Limited"
+    period: "2022"
+    current: false
+    nuggets:
+      - "Li-Ion Cell Modeling"
+      - "MATLAB / Simulink"
+      - "EKF SoC Estimation"
+    params:
+      - label: "Modeling"
+        value: "Li-Ion Battery Cells (Simulink)"
+      - label: "Algorithm"
+        value: "EKF State-of-Charge Estimation"
+
+skills:
+  - group: "Core Competencies"
+    accent: "accent"
+    items: ["System Architecture", "Embedded & Compute", "Mixed-Signal", "SI/PI & EMI/EMC", "Design Reliability"]
+  - group: "Design Tools"
+    accent: "led"
+    items: ["ORCAD X", "KiCad", "LTspice", "Ansys SIwave"]
+  - group: "Peripheral Interfaces"
+    accent: ""
+    items: ["PCIe", "10G SFP", "Gigabit Ethernet", "DDR", "eMMC", "I2C / SPI"]
+  - group: "Programming"
+    accent: ""
+    items: ["C", "Python", "MATLAB"]
+  - group: "Software & CAD"
+    accent: ""
+    items: ["Vivado / Vitis", "MATLAB / Simulink", "VS Code", "FreeCAD", "Fusion 360", "Git", "LaTeX"]
+
+education:
+  degree: "B.Tech., Electrical & Electronics Engineering"
+  school: "M S Ramaiah University of Applied Sciences"
+  period: "2019 – 2023"
+  grade: "8.6"
+  activities: "IEEE RUAS Branch · Innovation Challenge · Electronics Club"
+
+publications:
+  - title: "Load-Data Imputation and Economic Feasibility Analysis of an Academic Institution"
+    venue: "IEEE ICECET 2023, Cape Town"
+    doi: "10.1109/ICECET58911.2023.10389395"
+    url: "https://doi.org/10.1109/ICECET58911.2023.10389395"
+  - title: "A Solar Powered Kiosk for Contactless Body Temperature Sensor and Hand Sanitizer Dispenser to Monitor and Control Covid-19 Disease"
+    venue: "IEEE RTEICT 2021, Bengaluru"
+    doi: "10.1109/RTEICT52294.2021.9573663"
+    url: "https://doi.org/10.1109/RTEICT52294.2021.9573663"
+
+recognitions:
+  - title: "The Best Student RoadTester of 2021"
+    org: "Element14 Electronics"
+  - title: "Element14 Rising Contributor of 2021"
+    org: "Element14 Community"
+  - title: "Digital Fever (Project14) — First Place Winner"
+    org: "Element14 Community Contest"
+  - title: "Winner, Stackable Study Buddy Project"
+    org: "Hackathon 1.0, LionCircuits × PCB CUPID"
+  - title: "NPTEL MOOC Test — MSP430 Winner"
+    org: "TI University Program"

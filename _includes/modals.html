@@ -1,0 +1,83 @@
+<!-- Tune In (/now) Transceiver Modal -->
+<div id="tune-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="tune-modal-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <div>
+        <div class="mono" style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.75rem;margin-bottom:0.25rem;">
+          <span class="led-dot" aria-hidden="true"></span>
+          <span class="led-text">RX LOCKED</span>
+          <span class="muted">·</span>
+          <span class="accent-text" style="font-weight:600;">NGU {{ site.data.now.day }}.{{ site.data.now.month }} MHz</span>
+        </div>
+        <h2 id="tune-modal-title">What I'm Tuned Into Now</h2>
+      </div>
+      <button class="modal-close" type="button" data-close-modal aria-label="Close">✕</button>
+    </div>
+
+    {% for item in site.data.now.items %}
+      <div class="now-item">
+        <div class="now-item-label {% if item.accent == 'led' %}led-text{% elsif item.accent == 'warm' %}warm-text{% else %}accent-text{% endif %}">
+          {{ item.label }}
+        </div>
+        <p>{{ item.text }}</p>
+      </div>
+    {% endfor %}
+
+    <div class="now-meter mono">
+      <span style="display:inline-flex;align-items:center;">
+        {{ site.data.now.signal_strength }}
+        <span class="signal-bars" aria-hidden="true">
+          <span style="height:4px;background:var(--led);"></span>
+          <span style="height:6px;background:var(--led);"></span>
+          <span style="height:8px;background:var(--led);"></span>
+          <span style="height:10px;background:var(--accent);"></span>
+          <span style="height:12px;background:var(--warm);"></span>
+        </span>
+      </span>
+      <span>Updated {{ site.data.now.updated_label }}</span>
+    </div>
+  </div>
+</div>
+
+<!-- Contact / Request PDF Modal (Formspree) -->
+<div id="contact-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+  <div class="modal-dialog">
+    <div class="modal-head">
+      <div>
+        <h2 id="contact-modal-title">Contact</h2>
+        <p id="contact-modal-desc">
+          {{ site.data.home.contact_intro }}
+        </p>
+      </div>
+      <button class="modal-close" type="button" data-close-modal aria-label="Close">✕</button>
+    </div>
+
+    <form action="{{ site.formspree_endpoint | default: 'https://formspree.io/f/mdabbqna' }}" method="POST">
+      <div class="form-grid-2">
+        <div class="field">
+          <label for="modal-name">Name</label>
+          <input id="modal-name" type="text" name="name" required placeholder="Your name" />
+        </div>
+        <div class="field">
+          <label for="modal-email">Email</label>
+          <input id="modal-email" type="email" name="email" required placeholder="you@example.com" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="modal-subject">Subject</label>
+        <input id="modal-subject" type="text" name="subject" placeholder="Electronics design / Project inquiry / Consulting" />
+      </div>
+
+      <div class="field">
+        <label for="modal-message">Message</label>
+        <textarea id="modal-message" name="message" rows="4" required placeholder="Share a bit about what you're working on..."></textarea>
+      </div>
+
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;margin-top:0.25rem;">
+        <a href="{{ '/contact/' | relative_url }}" class="muted" style="font-size:0.75rem;">Open full contact page</a>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </div>
+    </form>
+  </div>
+</div>

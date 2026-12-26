@@ -1,0 +1,16 @@
+# Live "Tune In" overlay data (Option C Yagi Antenna on landing page)
+# Update day, month, and items anytime — the frequency badge (NGU.DD.MM MHz) updates automatically.
+day: "26"
+month: "12"
+updated_label: "Dec 2026"
+signal_strength: "S9+20dB"
+items:
+  - label: "On the Air · Ham Radio"
+    accent: "led"
+    text: "Diving into amateur radio, picked up a new transceiver, and currently waiting on my callsign to get on the air."
+  - label: "Experimenting · Agentic AI in Hardware"
+    accent: "accent"
+    text: "Exploring agentic AI workflows for 3D mechanical CAD and PCB design — seeing where automation genuinely helps real hardware cycles."
+  - label: "Reading · Current Book"
+    accent: "warm"
+    text: "Reading <strong>The Squiggly Career</strong> by Helen Tupper &amp; Sarah Ellis."
