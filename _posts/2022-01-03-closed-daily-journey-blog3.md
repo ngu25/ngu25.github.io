@@ -15,6 +15,17 @@ description: Simply to self document and learn from experience. Closed space :)
 password_hash: 9ef54ac2f6bf457c44c84a6c38aa199e07412382dc4a01aed8896bb39664647e
 ---
 ## Revisiting myself
+<i>26th December 2026</i>
+
+- Last journal of the year and this month ran blazing fast. Predominantly because of the pace at work where I did 2 ECAD release and 1 MCAD release, still lagging to do one of each now. We're planning to try our some promising satcom projects now. 
+- Reflecting slightly more on why and how for certain things. There is a convention to doing certain thinks, like the time and age when one got to study and graduate, but looks like it's quickly changing. We got to keep doing minor masters sprints again and again for the topics of interest to build and dliver ambitious projects.
+- Visited ADI office with YM and met J there who recently joined. Turns out sometimes it's just about you ask for it, hoping for the best and if luck turns out, you get it. There is just a chance, and no certainty in anything - I am understanding this a little more now. Backing off thinking about 'what if not' isn't gonna help as the outcome is definite if not attempted. Same to what I have written down earlier here - if given a chance to go out to an unknown event, we're better off taking a chance to go rather than spending the day where you know what the outcome would be.
+
+Cheers! 2026 had a lot of sample space widening, butterflies in the stomach and some self-doubts, which hopefully converges or I better adapt to it. Eventful!
+
+---
+
+## Revisiting myself
 <i>25th November 2026</i>
 
 The last entry of 16th June 2024 was around the time I completed 1 year at work and now it's +2.5 years later. A lot of interesting things, new learnings have happened. What I am continuing on from then is the innate curiosity in exploration but realizing there needs to be an overarching direction. Build some interesting electronics systems for industrial and defense applications, visited facilities and learnt one or two about end-to-end product development for mixed-signal and high-speed electronics designs which was the driving reason for me to move into this current role at a deftech company.  
