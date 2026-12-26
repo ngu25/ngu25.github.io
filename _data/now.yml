@@ -10,7 +10,7 @@ items:
     text: "Diving into amateur radio, picked up a new transceiver, and currently waiting on my callsign to get on the air."
   - label: "Experimenting · Agentic AI in Hardware"
     accent: "accent"
-    text: "Exploring agentic AI workflows for end-to-end systems design (ECAD, MCAD) - seeing where automation genuinely helps real hardware cycles."
+    text: "Exploring end-to-end systems design (ECAD, MCAD, Software) workflows to see where AI tooling genuinely helps real hardware cycles."
   - label: "Reading · Current Book"
     accent: "warm"
     goodreads_sync: true
