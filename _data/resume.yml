@@ -44,7 +44,7 @@ experience:
     nuggets:
       - "Li-Ion Cell Modeling"
       - "MATLAB / Simulink"
-      - "EKF SoC Estimation"
+      - "Battery Systems"
     params:
       - label: "Modeling"
         value: "Li-Ion Battery Cells (Simulink)"
