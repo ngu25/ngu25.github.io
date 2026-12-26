@@ -10,8 +10,8 @@ maker:
     date: "2025-11-15"
     year: "2025"
     cover: "/assets/images/projects/rgb_p14.jpg"
-    summary: "Desktop tower LED built to syncronize with the display vibrancy, real-time, WiFi connected with Addressable RGB LEDs."
-    tags: ["LED", "WiFi", "Project14"]
+    summary: "Desktop tower LED built to syncronize with the display vibrancy, real-time, WiFi connected with addressable RGB LEDs."
+    tags: ["WLED", "WiFi", "Project14"]
     url-e14: "https://community.element14.com/challenges-projects/design-challenges/light-up-your-life/f/forum/56431/desk-led-towers---the-demo---rgb-for-radiantgoofybulbs"
     url-github: "https://github.com/ngu25/LightUpLife-Element-14"
 
@@ -21,7 +21,7 @@ maker:
     year: "2025"
     cover: "/assets/images/projects/study_buddy.jpg"
     summary: "A modular desktop device, with pomodoro timer, presense detection and ambient LEDs, all stackable and configurable to tinker on."
-    tags: ["Toy", "Lion Circuits", "Hackathon"]
+    tags: ["Hackathon", "Lion Circuits", "Maker"]
     url-github: "https://github.com/ngu25/Study_Buddy"
 
   - title: "STM32U5A9J-DK Discovery Kit — RoadTest"

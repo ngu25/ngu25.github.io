@@ -1,10 +1,14 @@
-# Sample workflow for building and deploying a Jekyll site to GitHub Pages
+# Build and deploy Jekyll site to GitHub Pages (with daily Goodreads currently-reading sync)
 name: Deploy Jekyll with GitHub Pages dependencies preinstalled
 
 on:
   # Runs on pushes targeting the default branch
   push:
     branches: ["main"]
+
+  # Daily scheduled rebuild (07:30 IST / 02:00 UTC) so Goodreads currently-reading stays fresh
+  schedule:
+    - cron: "0 2 * * *"
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -16,7 +20,6 @@ permissions:
   id-token: write
 
 # Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
-# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
   group: "pages"
   cancel-in-progress: false
@@ -28,6 +31,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Sync Goodreads currently-reading book
+        run: python3 scripts/sync_goodreads.py
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Build with Jekyll

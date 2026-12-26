@@ -6,7 +6,6 @@ image: /assets/images/blog/techy_poster.jpeg
 headerImage: false
 published: false
 tag:
-- notes
 - blog
 - tech
 - travel

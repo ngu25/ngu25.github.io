@@ -10,7 +10,8 @@ items:
     text: "Diving into amateur radio, picked up a new transceiver, and currently waiting on my callsign to get on the air."
   - label: "Experimenting · Agentic AI in Hardware"
     accent: "accent"
-    text: "Exploring agentic AI workflows for 3D mechanical CAD and PCB design — seeing where automation genuinely helps real hardware cycles."
+    text: "Exploring agentic AI workflows for end-to-end systems design (ECAD, MCAD) - seeing where automation genuinely helps real hardware cycles."
   - label: "Reading · Current Book"
     accent: "warm"
-    text: "Reading <strong>The Squiggly Career</strong> by Helen Tupper &amp; Sarah Ellis."
+    goodreads_sync: true
+    text: "<strong>Harvesting the Crown Jewel: The Unfinished Search for a Unified Design Workflow</strong> by D. K. Singh"
