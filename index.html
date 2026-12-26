@@ -26,7 +26,7 @@ title: Home
               <path class="rf-arc" d="M8 7.5 C5 10, 5 14, 8 16.5" stroke-width="1.4" style="stroke: var(--led);" />
               <path class="rf-arc" d="M4 5 C1 9, 1 15, 4 19" stroke-width="1.1" stroke-opacity="0.55" style="stroke: var(--led);" />
             </svg>
-            <span class="accent-text" style="font-weight:600;">NGU {{ site.data.now.day }}.{{ site.data.now.month }} MHz</span>
+            <span class="accent-text js-ngu-freq" style="font-weight:600;">NGU {{ site.time | date: "%d.%m" }} MHz</span>
           </button>
         </div>
       </div>
@@ -64,7 +64,7 @@ title: Home
 
     <!-- Example 3: Side-by-Side Top Strip (Left Yagi + NGU DD.MM MHz) above clickable portrait -->
     <div class="hero-media-desktop">
-      <button type="button" class="hero-tune-trigger" data-open-tune aria-label="Tune in — see what I'm working on right now" title="Click to tune in (NGU {{ site.data.now.day }}.{{ site.data.now.month }} MHz)">
+      <button type="button" class="hero-tune-trigger" data-open-tune aria-label="Tune in — see what I'm working on right now" title="Click to tune in">
         <span class="hero-tune-strip">
           <svg class="yagi-inline-svg" width="46" height="24" viewBox="0 0 46 24" fill="none" stroke-linecap="round" aria-hidden="true">
             <line x1="44" y1="12" x2="11" y2="12" stroke-width="1.8" style="stroke: var(--muted);" />
@@ -78,7 +78,7 @@ title: Home
           </svg>
           <span class="freq-pill-top mono">
             <span class="led-dot" aria-hidden="true"></span>
-            <span>NGU {{ site.data.now.day }}.{{ site.data.now.month }} MHz</span>
+            <span class="js-ngu-freq">NGU {{ site.time | date: "%d.%m" }} MHz</span>
           </span>
         </span>
 

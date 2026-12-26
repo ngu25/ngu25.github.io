@@ -1,6 +1,16 @@
 (function () {
   "use strict";
 
+  /* ---------------- Live Date Frequency Sync (NGU DD.MM MHz) ---------------- */
+  var freqNodes = document.querySelectorAll(".js-ngu-freq");
+  if (freqNodes.length) {
+    var now = new Date();
+    var dd = String(now.getDate()).padStart(2, "0");
+    var mm = String(now.getMonth() + 1).padStart(2, "0");
+    var freqText = "NGU " + dd + "." + mm + " MHz";
+    freqNodes.forEach(function (node) { node.textContent = freqText; });
+  }
+
   /* ---------------- Theme Switch (Dark / Light) ---------------- */
   var themeBtn = document.getElementById("site-theme-toggle");
   function currentTheme() {

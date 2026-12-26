@@ -1,7 +1,5 @@
-# Live "Tune In" overlay data (Option C Yagi Antenna on landing page)
-# Update day, month, and items anytime — the frequency badge (NGU.DD.MM MHz) updates automatically.
-day: "26"
-month: "12"
+# Live "Tune In" overlay data (Yagi Antenna on landing page)
+# Frequency badge (NGU DD.MM MHz) auto-syncs with today's date (build time + live browser date).
 updated_label: "Dec 2026"
 signal_strength: "S9+20dB"
 items:
