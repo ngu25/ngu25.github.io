@@ -182,55 +182,40 @@ title: Home
     </ol>
   </section>
 
-  <!-- 5. CONTRIBUTIONS & WRITING (Auto-merged _posts + _data/external_writing.yml) -->
+  <!-- 5. CONTRIBUTIONS & WRITING (Idea 4: Spec-Sheet Log — Native Blog Posts Sorted by Latest) -->
   <section class="section">
     <div class="section-head">
       <h2 class="section-title">Contributions &amp; Writing</h2>
       <a class="section-link" href="{{ '/blog/' | relative_url }}">All Blogs →</a>
     </div>
 
-    {% assign writing_entries = "" | split: "" %}
-    {% assign native_blogs = site.posts | where: "category", "blog" | where_exp: "p", "p.hidden != true" %}
-    {% for post in native_blogs %}
-      {% assign ptags = post.tags | join: "," | downcase %}
-      {% unless ptags contains "cycling" or ptags contains "rides" or ptags contains "trip_with_me" or ptags contains "kindle" %}
-        {% assign sort_key = post.date | date: "%Y-%m-%d" %}
-        {% assign yr = post.date | date: "%Y" %}
-        {% capture entry %}{{ sort_key }}|||native|||{{ post.title }}|||Blog|||{{ yr }}|||{{ post.url | relative_url }}{% endcapture %}
-        {% assign writing_entries = writing_entries | push: entry %}
-      {% endunless %}
-    {% endfor %}
-    {% for ext in site.data.external_writing %}
-      {% capture entry %}{{ ext.date }}|||external|||{{ ext.title }}|||{{ ext.source }}|||{{ ext.year }}|||{{ ext.url }}{% endcapture %}
-      {% assign writing_entries = writing_entries | push: entry %}
-    {% endfor %}
-    {% assign sorted_writing = writing_entries | sort | reverse %}
-
-    <div class="writing-list">
-      {% for item in sorted_writing limit: 7 %}
-        {% assign parts = item | split: "|||" %}
-        {% assign w_type = parts[1] %}
-        {% assign w_title = parts[2] %}
-        {% assign w_source = parts[3] %}
-        {% assign w_year = parts[4] %}
-        {% assign w_url = parts[5] %}
-        {% if w_type == "native" %}
-          <a class="writing-row" href="{{ w_url }}">
-            <span class="writing-title">{{ w_title }}</span>
-            <span class="writing-meta">
-              <span class="tag">{{ w_source }}</span>
-              <span>{{ w_year }}</span>
-            </span>
-          </a>
-        {% else %}
-          <a class="writing-row" href="{{ w_url }}" target="_blank" rel="noopener">
-            <span class="writing-title">{{ w_title }}</span>
-            <span class="writing-meta">
-              <span class="tag accent-text">{{ w_source }} ↗</span>
-              <span>{{ w_year }}</span>
-            </span>
-          </a>
+    {% assign latest_blogs = site.posts | where: "category", "blog" | where_exp: "p", "p.hidden != true" | sort: "date" | reverse %}
+    <div class="card spec-log">
+      <div class="spec-log-head mono">
+        <span>DATE</span>
+        <span>TITLE</span>
+        <span class="spec-log-topic">TOPIC</span>
+      </div>
+      {% for post in latest_blogs limit: 6 %}
+        {% assign tlist = post.tags | join: "," | downcase %}
+        {% assign topic_label = "Notes" %}
+        {% assign topic_class = "" %}
+        {% if tlist contains "hardware" or tlist contains "analog" or tlist contains "ai" or tlist contains "electronics" or tlist contains "clevertronics" %}
+          {% assign topic_label = "Hardware" %}
+          {% assign topic_class = " tag-hw" %}
+        {% elsif tlist contains "rides" or tlist contains "cycling" or tlist contains "trip_with_me" %}
+          {% assign topic_label = "Rides" %}
+          {% assign topic_class = " tag-rides" %}
+        {% elsif tlist contains "reading" or tlist contains "kindle" or tlist contains "books" %}
+          {% assign topic_label = "Reading" %}
+          {% assign topic_class = " tag-reading" %}
         {% endif %}
+
+        <a class="spec-log-row" href="{{ post.url | relative_url }}">
+          <span class="spec-log-date mono">{{ post.date | date: "%Y-%m" }}</span>
+          <span class="spec-log-title">{{ post.title }}</span>
+          <span class="spec-log-topic"><span class="tag{{ topic_class }}">{{ topic_label }}</span></span>
+        </a>
       {% endfor %}
     </div>
   </section>

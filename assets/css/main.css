@@ -875,7 +875,78 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
   margin-top: 0.5rem;
 }
 
-/* ---------- Writing & Blog List ---------- */
+/* ---------- Spec-Sheet Writing Log (Idea 4) ---------- */
+
+.spec-log {
+  overflow: hidden;
+  font-size: 0.8125rem;
+}
+
+.spec-log-head {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr) 104px;
+  gap: 0.75rem;
+  padding: 0.5rem 0.85rem;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--surface-subtle);
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
+.spec-log-row {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr) 104px;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--fg);
+  text-decoration: none;
+  transition: background-color 130ms ease;
+}
+.spec-log-row:last-child {
+  border-bottom: 0;
+}
+.spec-log-row:hover {
+  background-color: var(--bg);
+  text-decoration: none;
+}
+.spec-log-row:hover .spec-log-title {
+  color: var(--accent);
+}
+
+.spec-log-date {
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.spec-log-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--fg);
+  min-width: 0;
+  transition: color 130ms ease;
+}
+
+.spec-log-topic {
+  text-align: right;
+}
+
+.tag-hw {
+  background-color: var(--accent-tint);
+  color: var(--accent);
+}
+.tag-rides {
+  background-color: rgba(34, 197, 94, 0.12);
+  color: var(--led);
+}
+.tag-reading {
+  background-color: rgba(245, 158, 11, 0.12);
+  color: var(--warm);
+}
+
+/* ---------- Writing & Tags List ---------- */
 
 .writing-list {
   border-top: 1px solid var(--border);
@@ -1574,5 +1645,20 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
     width: 92px;
     min-width: 92px;
     height: 68px;
+  }
+  .spec-log-head {
+    grid-template-columns: 68px minmax(0, 1fr);
+  }
+  .spec-log-head span:last-child {
+    display: none;
+  }
+  .spec-log-row {
+    grid-template-columns: 68px minmax(0, 1fr);
+    gap: 0.45rem 0.6rem;
+    padding: 0.65rem 0.75rem;
+  }
+  .spec-log-topic {
+    grid-column: 2;
+    text-align: left;
   }
 }
