@@ -7,13 +7,13 @@ title: Blog
   <div>
     <h1 class="page-title">Blog</h1>
     <p class="page-subtitle">
-      Chronological archive of notes on hardware design, technology, reading highlights, and long-distance rides.
+      Chronological archive of notes on hardware design, technology, travel, and reading highlights.
     </p>
     <div class="filter-bar" data-filter-group="blog">
       <button type="button" class="filter-btn is-active" data-filter="all">All</button>
       <button type="button" class="filter-btn" data-filter="hardware">Hardware</button>
-      <button type="button" class="filter-btn" data-filter="notes">Notes &amp; Tech</button>
-      <button type="button" class="filter-btn" data-filter="rides">Rides</button>
+      <button type="button" class="filter-btn" data-filter="tech-notes">Tech Notes</button>
+      <button type="button" class="filter-btn" data-filter="travel">Travel</button>
       <button type="button" class="filter-btn" data-filter="reading">Reading</button>
     </div>
   </div>
@@ -28,13 +28,13 @@ title: Blog
   <div class="row-list">
     {% for post in blog_posts %}
       {% assign tlist = post.tags | join: "," | downcase %}
-      {% assign bucket = "notes" %}
-      {% if tlist contains "hardware" or tlist contains "analog" or tlist contains "ai" or tlist contains "electronics" or tlist contains "clevertronics" %}
-        {% assign bucket = "hardware" %}
-      {% elsif tlist contains "rides" or tlist contains "cycling" or tlist contains "trip_with_me" %}
-        {% assign bucket = "rides" %}
+      {% assign bucket = "tech-notes" %}
+      {% if tlist contains "travel" or tlist contains "rides" or tlist contains "cycling" or tlist contains "trip_with_me" %}
+        {% assign bucket = "travel" %}
       {% elsif tlist contains "reading" or tlist contains "kindle" or tlist contains "books" %}
         {% assign bucket = "reading" %}
+      {% elsif tlist contains "hardware" or tlist contains "analog" or tlist contains "ai" or tlist contains "electronics" or tlist contains "clevertronics" %}
+        {% assign bucket = "hardware" %}
       {% endif %}
 
       <a class="card card-interactive row-card" href="{{ post.url | relative_url }}" data-filter-item="blog" data-cats="{{ bucket }}">

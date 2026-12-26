@@ -6,7 +6,7 @@ Personal hardware engineering portfolio, projects archive, blog, and Off the Ben
 
 | What to Update | File to Edit |
 | :--- | :--- |
-| **New blog post or ride story** | Add a Markdown file in `_posts/YYYY-MM-DD-title.md` (tag `rides` to auto-add under **Off the Bench → Ride Stories**) |
+| **New blog post or ride story** | Add a Markdown file in `_posts/YYYY-MM-DD-title.md` (topics auto-group into **Hardware**, **Tech Notes**, **Travel**, **Reading**; tag `rides` or `cycling` to auto-add under **Off the Bench → Ride Stories**) |
 | **Landing hero text, Core Focus, Featured Spaces** | `_data/home.yml` |
 | **Live "Tune In" (`NGU DD.MM MHz`) status** | `_data/now.yml` |
 | **Projects (auto-sorted newest first, supports `url-e14` & `url-github`)** | `_data/projects.yml` |

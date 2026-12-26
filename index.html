@@ -198,17 +198,17 @@ title: Home
       </div>
       {% for post in latest_blogs limit: 6 %}
         {% assign tlist = post.tags | join: "," | downcase %}
-        {% assign topic_label = "Notes" %}
+        {% assign topic_label = "Tech Notes" %}
         {% assign topic_class = "" %}
-        {% if tlist contains "hardware" or tlist contains "analog" or tlist contains "ai" or tlist contains "electronics" or tlist contains "clevertronics" %}
-          {% assign topic_label = "Hardware" %}
-          {% assign topic_class = " tag-hw" %}
-        {% elsif tlist contains "rides" or tlist contains "cycling" or tlist contains "trip_with_me" %}
-          {% assign topic_label = "Rides" %}
-          {% assign topic_class = " tag-rides" %}
+        {% if tlist contains "travel" or tlist contains "rides" or tlist contains "cycling" or tlist contains "trip_with_me" %}
+          {% assign topic_label = "Travel" %}
+          {% assign topic_class = " tag-travel" %}
         {% elsif tlist contains "reading" or tlist contains "kindle" or tlist contains "books" %}
           {% assign topic_label = "Reading" %}
           {% assign topic_class = " tag-reading" %}
+        {% elsif tlist contains "hardware" or tlist contains "analog" or tlist contains "ai" or tlist contains "electronics" or tlist contains "clevertronics" %}
+          {% assign topic_label = "Hardware" %}
+          {% assign topic_class = " tag-hw" %}
         {% endif %}
 
         <a class="spec-log-row" href="{{ post.url | relative_url }}">
