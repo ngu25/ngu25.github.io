@@ -2,9 +2,19 @@
 # - Top 4 `maker` entries by `date` automatically appear on the landing page under Maker & Community.
 # - All `maker` entries appear chronologically on /projects/ with cover images.
 # - `systems` entries appear ONLY on the landing page under Projects -> Systems.
-# Supported links per project: `url-e14` and/or `url-github` (both display when provided).
+# Supported links per project: `url-web`, `url-e14`, and/or `url-github` (all display when provided).
 
 maker:
+  - title: "KISSMatrix"
+    category: "Maker & Community"
+    date: "2026-12-28"
+    year: "2026"
+    cover: "/assets/images/projects/kissmatrix.jpg"
+    summary: "Turn any smartphone into a fast, wireless 3×3 tactile macro keypad for your computer — Keep It Super Simple, zero phone app install, localhost web editor, and native OS HID."
+    tags: ["Python", "WebSockets", "PWA", "HID"]
+    url-web: "https://ngu25.github.io/KISSMatrix/"
+    url-github: "https://github.com/ngu25/KISSMatrix"
+
   - title: "Light Up Life"
     category: "Maker & Community"
     date: "2025-11-15"

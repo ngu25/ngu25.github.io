@@ -1,7 +1,8 @@
 {% assign p = include.project %}
+{% assign url_web = p['url-web'] %}
 {% assign url_e14 = p['url-e14'] %}
 {% assign url_gh = p['url-github'] %}
-{% assign primary_url = url_e14 | default: url_gh | default: p.url %}
+{% assign primary_url = url_web | default: url_e14 | default: url_gh | default: p.url %}
 
 <article class="card card-interactive row-card"{% if include.filter_group %} data-filter-item="{{ include.filter_group }}" data-cats="{{ include.filter_cat }}"{% endif %}>
   {% if p.cover %}
@@ -27,15 +28,18 @@
       </h3>
       <span class="row-meta">
         <span>{% if include.show_category %}{{ p.category }} · {% endif %}{{ p.year }}</span>
-        {% if url_e14 or url_gh or p.url %}
+        {% if url_web or url_e14 or url_gh or p.url %}
           <span class="row-links">
+            {% if url_web %}
+              <a class="ext-link-pill" href="{{ url_web }}" target="_blank" rel="noopener">{{ p.link_label | default: "Live Site" }} ↗</a>
+            {% endif %}
             {% if url_e14 %}
               <a class="ext-link-pill" href="{{ url_e14 }}" target="_blank" rel="noopener">Element14 ↗</a>
             {% endif %}
             {% if url_gh %}
               <a class="ext-link-pill" href="{{ url_gh }}" target="_blank" rel="noopener">GitHub ↗</a>
             {% endif %}
-            {% if url_e14 == nil and url_gh == nil and p.url %}
+            {% if url_web == nil and url_e14 == nil and url_gh == nil and p.url %}
               <a class="ext-link-pill" href="{{ p.url }}" target="_blank" rel="noopener">{{ p.link_label | default: "Link" }} ↗</a>
             {% endif %}
           </span>
